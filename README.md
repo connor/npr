@@ -1,3 +1,5 @@
+
+
 # npr
 
 This is an [NPR](https://npr.org) Mac app that sits in your menu bar.
@@ -18,7 +20,7 @@ This app allows you to:
 
 * Stream an NPR audio stream.
 * Toggle play/pause using the macOS play/pause media keys.
-* Change the NPR station you want to listen to in the Preferences window (it is saved for subsequent runs)
+* Change the NPR station you want to listen to in the Preferences window by searching by ZIP code (it is saved for subsequent runs)
 * ... that's it!
 
 ## feedback
